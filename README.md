@@ -1,11 +1,12 @@
 #WEB-RETAS
+
 Banner: YANSS
 Platform: Android / Termux
 Runtime: Python 3
 
 #Instalasi di Termux
 
-Jalankan perintah berikut satu per satu:
+#Jalankan perintah berikut satu per satu:
 pkg update -y && pkg upgrade -y
 pkg install -y git python
 git clone https://github.com/USERNAME/REPOSITORY.git
