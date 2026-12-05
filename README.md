@@ -9,8 +9,8 @@ Runtime: Python 3
 #Jalankan perintah berikut satu per satu:
 pkg update -y && pkg upgrade -y
 pkg install -y git python
-git clone https://github.com/USERNAME/REPOSITORY.git
-cd REPOSITORY
+git clone https://github.com/yanssorder-wq/tools.git
+cd tools
 chmod +x install.sh
 bash install.sh
 python main.py
