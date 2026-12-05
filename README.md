@@ -18,7 +18,7 @@ python main.py
 
 
 
-#Menu yang tersedia ditampilkan melalui program setelah dijalankan. Pilih nomor menu sesuai fitur yang ingin dibuka.
+## Menu yang tersedia ditampilkan melalui program setelah dijalankan. Pilih nomor menu sesuai fitur yang ingin dibuka.
 
 NIK format checker
 Fitur NIK format checker tersedia pada menu 28.
