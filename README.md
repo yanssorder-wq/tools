@@ -4,9 +4,10 @@ Banner: YANSS
 Platform: Android / Termux
 Runtime: Python 3
 
-#Instalasi di Termux
+##Instalasi di Termux
 
-#Jalankan perintah berikut satu per satu:
+###Jalankan perintah berikut satu per satu:
+'''bash
 pkg update -y && pkg upgrade -y
 pkg install -y git python
 git clone https://github.com/yanssorder-wq/tools.git
